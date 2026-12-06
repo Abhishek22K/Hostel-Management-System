@@ -31,7 +31,7 @@ window.print();
 <body>
 <table width="100%" border="0">
 <?php 
-		 $ret= mysql_query("SELECT * FROM registration where emailid = '".$_GET['id']."'");
+		 $ret= mysql_query("SELECT * FROM registration where emailid = '".mysql_real_escape_string($_GET['id'], $bd)."'");
 			while($row=mysql_fetch_array($ret))
 			{
 			?>
